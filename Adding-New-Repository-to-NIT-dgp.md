@@ -4,7 +4,7 @@ You should follow the guidelines stated below. Please read this carefully before
 
 ## Guidelines for maintainers
 1. The student should be enrolled in NIT Durgapur for the current Academic session when he adds the repository.
-2. Join our [gitter channel](https://gitter.im/NIT-dgp/General) and [mailing list](https://groups.google.com/forum/?hl=en#!forum/nitdopensource).
+2. Join our [gitter channel](https://gitter.im/NIT-dgp/General), [mailing list](https://groups.google.com/forum/?hl=en#!forum/nitdopensource) and [facebook group](https://www.facebook.com/groups/NITDgpOS).
 3. The student should have adequate involvement and contribution in our community.
 4. The student should abide by the [Code of Conduct](https://github.com/NIT-dgp/Guidelines/blob/master/CODE_OF_CONDUCT.md). Any act of misconduct shall be dealt strongly and NIT-dgp holds the right to remove that person from the Organization.
 5. The student should be ready to take enough responsibilities as the maintainer of the repository and help those who try to contribute to the repository.
