@@ -19,7 +19,10 @@ You should follow the guidelines stated below. Please read this carefully before
 After you fill out this form we will add you to our organization after reviewing your project and involvement. Once you have the permissions it's just few steps to add your repository.
 
 1. Go to the `Settings` tab of your repository
+![settings](https://cloud.githubusercontent.com/assets/10486343/22163632/978dd1f4-df79-11e6-8413-25124024cfbc.png)
 2. Scroll down to the `Danger Zone` section and press the `Transfer` button
+![transfer](https://cloud.githubusercontent.com/assets/10486343/22163645/a19ad584-df79-11e6-9c90-5336a8dcb183.png)
 3. Enter you repository name and the organization name as `NIT-dgp`
+![confirm](https://cloud.githubusercontent.com/assets/10486343/22163648/a83d49b2-df79-11e6-94ed-b54be5fc6f88.png)
 
 Voila! You are done. The repository will be transferred to  our organization. The url of the repository of the changes. It is better to update the remote urls in your local repository as well. See [Transferring a repository](https://help.github.com/articles/about-repository-transfers/) in Github Help.
