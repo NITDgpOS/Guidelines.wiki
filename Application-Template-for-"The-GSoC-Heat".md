@@ -7,11 +7,9 @@
 
 **Telephone:**
 
-**Time Zone:**
-
 **Blog Link:** 
 
-_Most organizations make it a requirement to submit your weekly progress in form of blog post. Even if its not mandatory it's good to write a blog on our experience. You don't have to be regular._
+_Most organizations make it a requirement to submit your weekly progress in form of blog post. Even if its not mandatory it's good to write a blog on our experience. You don't have to be regular. Optional for "The GSoC Heat"_
 
 ## Code sample
 _Link to a patch/code sample made in the repository you want to contribute to. Include link to Pull requests even it isn't merged_
@@ -31,12 +29,14 @@ _Link to a patch/code sample made in the repository you want to contribute to. I
 _Describe your technical background; what languages you use, what projects you've contributed to before, links to GitHub or other code repositories or samples. Include as many as possible as this describes your previous works. Even if its a tarball or zip of an application you made or any app you hosted somewhere just upload that in github and share the link_
 
 ## Extra Information
+_This information isn't much important but Organizations still include it. So fill it up shouldn't take much time_
+
 - Link to resume:
 - University info
-  - University Name:
+  - University Name: NIT Durgapur
   - Major:
   - Current Year and Expected Graduation date:
-  - Degree (e.g. BSc, PhD):
+  - Degree: B.Tech
 - Other Contact info:
   - Alternate contact info in case your primary email above stops working:
   - Homepage:
