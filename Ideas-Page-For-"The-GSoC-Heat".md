@@ -1,3 +1,13 @@
 # UIP
 ## Minimize To System Tray
 We need to UIP to be unobstrusive and minimize to system tray instead of always staying at the taskbar and have options like `next` `previous` from the system Tray itself. This adaptation should work for Ubuntu and Windows atleast. 
+
+# cat-forum
+## Tagging system for threads
+Tags are a great way to classify contents in a blog/forum. It will greatly serve users to find specific type of content. cat-forum needs a tagging system that can serve this purpose. Look at [NIT-dgp/cat-forum#38](https://github.com/NIT-dgp/cat-forum/issues/38) for details.
+
+## email notification system
+We want users to get regular email notifications for threads and replies so that they get informed via mail when their content is liked/disliked or when a new answer is posted. Refer to [NIT-dgp/cat-forum#40](https://github.com/NIT-dgp/cat-forum/issues/40) for details.
+
+## A full fledged test suite
+cat-forum really lacks a good test suite. We want to have a 100% test coverage for cat-forum. We are using [rspec](http://rspec.info/) for writing tests. Read the [rspec docs](http://rspec.info/documentation/) and start writing good tests. Refer to [NIT-dgp/cat-forum#39](https://github.com/NIT-dgp/cat-forum/issues/39) for details.
