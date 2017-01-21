@@ -1,9 +1,14 @@
 ## Student info
 **Name:**
+
 **Alternate names:** (e.g. github username, irc nick, any other preferred names)
+
 **Email:**
+
 **Telephone:**
+
 **Time Zone:**
+
 **Blog Link:**
 
 ## Code sample
@@ -28,7 +33,7 @@ Describe your technical background; what languages you use, what projects you've
   - Current Year and Expected Graduation date:
   - Degree (e.g. BSc, PhD):
 - Other Contact info:
-  Alternate contact info in case your primary email above stops working:
-  Homepage:
-  Instant messaging:
-  Twitter:
+  - Alternate contact info in case your primary email above stops working:
+  - Homepage:
+  - Instant messaging:
+  - Twitter:
