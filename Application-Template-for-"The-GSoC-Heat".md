@@ -12,14 +12,17 @@
 **Blog Link:**
 
 ## Code sample
-Link to a patch/code sample
+Link to a patch/code sample made in the repository you want to contribute to
 
 ## Project info
 - **Proposal Title:**
+
   The name of your proposal. This should explain in a few words what you plan to do and include the name of the repository you want to contribute to e.g. "CAT-Forum: Creating email notification system".
 - **Proposal Abstract:**
+
   A short description of your proposed project
 - **Proposal Detailed Description/Timeline (*)**
+
   Please include timeline with milestones, preferably daily ones. You may wish to read the GSoC student guide which includes several examples of good proposals with timelines.
 
 ## Experience
