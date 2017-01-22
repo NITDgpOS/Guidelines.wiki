@@ -11,3 +11,7 @@ We want users to get regular email notifications for threads and replies so that
 
 ## A full fledged test suite
 cat-forum really lacks a good test suite. We want to have a 100% test coverage for cat-forum. We are using [rspec](http://rspec.info/) for writing tests. Read the [rspec docs](http://rspec.info/documentation/) and start writing good tests. Refer to [NIT-dgp/cat-forum#39](https://github.com/NIT-dgp/cat-forum/issues/39) for details.
+
+# Festcms
+## Template editing from admin panel
+Currently for editing the templates and styling pages, users need to edit the template files manually. But popular content management systems support theming from the admin panel. Festcms currently lacks this feature. Read issue [33](https://github.com/NIT-dgp/festcms/issues/33). for details.
