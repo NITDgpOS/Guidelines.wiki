@@ -40,3 +40,10 @@ Build a clean and simple theme for all views using Bootstrap only. Design proper
 
 ## Report number of new comer issues
 [`Finder` methods](https://github.com/NIT-dgp/contribute#finding-repos) returns an array of `repo`s user is interested in. We want to be able to report number of new comer issues of returned repos. First, you should [list all the labels](https://developer.github.com/v3/issues/labels/#list-all-labels-for-this-repository) in a given repo and find which ones are tagged for new comers. They are generally named as `new comer`, `new contributor`, `up for grabs`, `starter` etc. Check [this repo](https://github.com/up-for-grabs/up-for-grabs.net/search?utf8=%E2%9C%93&q=upforgrabs&type=Code) for a more comprehensive list. Next, you should make a request to [github issue search api](https://developer.github.com/v3/search/#search-issues) and find out number of such issues. Example query: https://api.github.com/search/issues?q=repo:rubygems/rubygems.org%20label:starter%20state:open
+
+## Sort by weekly commit count
+[`Finder` methods](https://github.com/NIT-dgp/contribute#finding-repos) returns an array of `repo`s user is interested in. We want to be able to sort repos by number of commits made in a specified number of weeks. You can get number of commits made in last 52 weeks using [github statics api](https://developer.github.com/v3/repos/statistics/#get-the-weekly-commit-count-for-the-repository-owner-and-everyone-else). You would need to sum commits made in the given number of weeks and sort repos accordingly. Have a look at [`ExtendedSort`](https://github.com/NIT-dgp/contribute/blob/master/lib/contribute/extended_sort.rb).
+
+## Write tests
+
+[#16](https://github.com/NIT-dgp/contribute/pull/16) had setup vcr and rspec, however most of our methods are untested. [How to Stub External Services in Tests](https://robots.thoughtbot.com/how-to-stub-external-services-in-tests#) is a nice blog on this topic. You should also read documentation of [vcr](https://github.com/vcr/vcr), [rspec](https://github.com/rspec/rspec) and [webmock](https://github.com/bblimke/webmock).
