@@ -1,4 +1,5 @@
-## Student info
+_(*) marked fields are mandatory_
+## Student info (*)
 **Name:**
 
 **Alternate names:** _(e.g. github username, irc nick, any other preferred names)_
@@ -7,21 +8,21 @@
 
 **Telephone:**
 
-**Blog Link:** 
+**Blog Link:** ( Optional )
 
 _Most organizations make it a requirement to submit your weekly progress in form of blog post. Even if its not mandatory it's good to write a blog on our experience. You don't have to be regular. Optional for "The GSoC Heat"_
 
-## Code sample
+## Code sample (*)
 _Link to a patch/code sample made in the repository you want to contribute to. Include link to Pull requests even it isn't merged_
 
-## Project info
+## Project info (*)
 - **Proposal Title:**
 
   _The name of your proposal. This should explain in a few words what you plan to do and include the name of the repository you want to contribute to e.g. "CAT-Forum: Creating email notification system"_
 - **Proposal Abstract:**
 
   A short description of your proposed project
-- **Proposal Detailed Description/Timeline (*)**
+- **Proposal Detailed Description/Timeline (**)**
 
   _Please include timeline with milestones, preferably daily ones (for "The GSoC Heat"). You may wish to read the GSoC student guide which includes several examples of good proposals with timelines. This is the most important part of the proposal as it mentions how you are going to work on the given timeline. Make it wisely and take time for this. You can see how I made the [Timeline for my GSoC proposal](https://publiclab.org/notes/ananyo2012/03-25-2016/expanded-q-a-system-for-publiclab-org#Timeline/milestones)_
 
