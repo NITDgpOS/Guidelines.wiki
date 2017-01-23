@@ -51,3 +51,14 @@ Build a clean and simple theme for all views using Bootstrap only. Design proper
 # manga
 ## Build GUI using Gtk
 GUI is a high priority requirement for manga. Check out https://github.com/NIT-dgp/manga/issues/4 for more info. 
+
+#Fearch
+## Add Download all button to ftp sites
+Issue is to inject js into an ftp page to add a "download all" button which automatically downloads all links on the
+page.
+Related Issue: https://github.com/NIT-dgp/chrome-search-extension/issues/61
+
+## Automatically preview download file:
+Whenever user stops typing, automatically crawl first ftp server on the results page and get the link of the file
+that matches the user input and preview the link, even before the user presses search.
+Related Issue: https://github.com/NIT-dgp/chrome-search-extension/issues/36
