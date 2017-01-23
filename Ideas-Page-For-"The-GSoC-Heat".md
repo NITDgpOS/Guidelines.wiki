@@ -1,6 +1,20 @@
 # UIP
 ## Minimize To System Tray
-We need to UIP to be unobstrusive and minimize to system tray instead of always staying at the taskbar and have options like `next` `previous` from the system Tray itself. This adaptation should work for Ubuntu and Windows atleast. 
+We need to UIP to be unobstrusive and minimize to system tray instead of always staying at the taskbar and have options like `next` `previous` from the system Tray itself. This adaptation should work for Ubuntu and Windows atleast.
+Related issues: https://github.com/NIT-dgp/UIP/issues/197
+
+## Automate Deployment and creation of executables:
+we have some executables and know of a general way(contact us at gitter) to create execs but it isn't done automatically. Would love it if we could create a script to autogenerate execs for each release.
+Related issues: https://github.com/NIT-dgp/UIP/issues/205
+
+## Delete Old Wallpapers:
+Delete wallpapers that get too old. These can be done in the following ways:
+1. download only one wallpaper at a time and delete it, when it is removed as the wallpaper.
+2. Delete old wallpapers after x days.
+3. Download multiple delete once changed.
+
+Related Issues: https://github.com/NIT-dgp/UIP/issues/120 
+
 
 # cat-forum
 ## Tagging system for threads
