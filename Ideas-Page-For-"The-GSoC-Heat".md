@@ -35,3 +35,8 @@ Currently django's default admin panel is used to enter data into the site. Howe
 
 ## Build a basic generic UI
 Build a clean and simple theme for all views using Bootstrap only. Design proper 404 and 500 pages. Also style the admin panel according to the theme. Check issues [#64](https://github.com/NIT-dgp/festcms/issues/64) and [#62](https://github.com/NIT-dgp/festcms/issues/62).
+
+# contribute
+
+## Report number of new comer issues
+[`Finder` methods](https://github.com/NIT-dgp/contribute#finding-repos) returns an array of `repo`s user is interested in. We want to be able to report number of new comer issues of returned repos. First, you should [list all the labels](https://developer.github.com/v3/issues/labels/#list-all-labels-for-this-repository) in a given repo and find which ones are tagged for new comers. They are generally named as `new comer`, `new contributor`, `up for grabs`, `starter` etc. Check [this repo](https://github.com/up-for-grabs/up-for-grabs.net/search?utf8=%E2%9C%93&q=upforgrabs&type=Code) for a more comprehensive list. Next, you should make a request to [github issue search api](https://developer.github.com/v3/search/#search-issues) and find out number of such issues. Example query: https://api.github.com/search/issues?q=repo:rubygems/rubygems.org%20label:starter%20state:open
