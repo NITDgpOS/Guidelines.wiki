@@ -47,3 +47,7 @@ Build a clean and simple theme for all views using Bootstrap only. Design proper
 ## Write tests
 
 [#16](https://github.com/NIT-dgp/contribute/pull/16) had setup vcr and rspec, however most of our methods are untested. [How to Stub External Services in Tests](https://robots.thoughtbot.com/how-to-stub-external-services-in-tests#) is a nice blog on this topic. You should also read documentation of [vcr](https://github.com/vcr/vcr), [rspec](https://github.com/rspec/rspec) and [webmock](https://github.com/bblimke/webmock).
+
+# manga
+## Build GUI using Gtk
+GUI is a high priority requirement for manga. Check out https://github.com/NIT-dgp/manga/issues/4 for more info. 
