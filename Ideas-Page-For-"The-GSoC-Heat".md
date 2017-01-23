@@ -7,7 +7,7 @@ Related issues: https://github.com/NIT-dgp/UIP/issues/197
 we have some executables and know of a general way(contact us at gitter) to create execs but it isn't done automatically. Would love it if we could create a script to autogenerate execs for each release.
 Related issues: https://github.com/NIT-dgp/UIP/issues/205
 
-## Delete Old Wallpapers:
+## Delete old Wallpapers:
 Delete wallpapers that get too old. These can be done in the following ways:
 1. download only one wallpaper at a time and delete it, when it is removed as the wallpaper.
 2. Delete old wallpapers after x days.
