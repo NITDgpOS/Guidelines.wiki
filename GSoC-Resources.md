@@ -56,6 +56,6 @@ All of us go through the same process of devouring the internet when we are writ
 
 * [Google Open Source Blog](https://opensource.googleblog.com/search/label/gsoc) - Blogs from students, mentors and organization administrators reflecting on Google Summer of Code
 * [Student and Mentor Manuals](https://developers.google.com/open-source/gsoc/resources/manual) - Great tips and FAQs for students and mentors interested in GSoC
-* [Google Summer of Code Archive](https://www.google-melange.com/archive/gsoc) - Archive of selected projects from GSoC 2009 to 2015.
+* [Google Summer of Code Archive](https://developers.google.com/open-source/gsoc/past-summers) - Archive of selected projects from GSoC 2005 to 2016.
 * [FLOSS Manuals - GSoCStudentGuide](http://write.flossmanuals.net/gsocstudentguide/what-is-google-summer-of-code/) - This is GOLD :blue_heart: :green_heart::purple_heart::yellow_heart:
 * [Github Search](https://github.com/search?p=1&q=gsoc&type=Repositories&utf8=%E2%9C%93) - Organizations using github repositories for GSoC.
