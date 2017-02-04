@@ -22,4 +22,6 @@ All of us go through the same process of devouring the internet when we writing 
 
 ### Blogs and Manuals
 
-* [Google Open Source Blog](https://opensource.googleblog.com/search/label/gsoc)
+* [Google Open Source Blog](https://opensource.googleblog.com/search/label/gsoc) - Blogs from students, mentors and organization administrators reflecting on Google Summer of Code
+* [Student and Mentor Manuals](https://developers.google.com/open-source/gsoc/resources/manual) - Great tips and FAQs for students and mentors interested in GSoC
+* [Google Summer of Code Archive](https://www.google-melange.com/archive/gsoc) - Archive of selected projects from GSoC 2009 to 2015.
