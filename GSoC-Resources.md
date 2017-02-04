@@ -1,4 +1,4 @@
-All of us go through the same process of devouring the internet when we writing our proposal for GSoC. This is an attempt to bookmark all those resources in one place.
+All of us go through the same process of devouring the internet when we are writing our proposal for GSoC. This is an attempt to bookmark all those resources in one place.
 
 ### GSoC 2017 Ideas page
 
@@ -58,3 +58,4 @@ All of us go through the same process of devouring the internet when we writing 
 * [Student and Mentor Manuals](https://developers.google.com/open-source/gsoc/resources/manual) - Great tips and FAQs for students and mentors interested in GSoC
 * [Google Summer of Code Archive](https://www.google-melange.com/archive/gsoc) - Archive of selected projects from GSoC 2009 to 2015.
 * [FLOSS Manuals - GSoCStudentGuide](http://write.flossmanuals.net/gsocstudentguide/what-is-google-summer-of-code/) - This is GOLD :blue_heart: :green_heart::purple_heart::yellow_heart:
+* [Github Search](https://github.com/search?p=1&q=gsoc&type=Repositories&utf8=%E2%9C%93) - Organizations using github repositories for GSoC.
