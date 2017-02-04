@@ -31,6 +31,12 @@ All of us go through the same process of devouring the internet when we are writ
 
 * [Ruby](https://github.com/rubygsoc/rubygsoc/wiki/Ideas-List)
 
+* [PublicLab](https://publiclab.org/wiki/gsoc-ideas)
+
+* [Coala](http://projects.coala.io/)
+
+* [FOSSASIA](http://labs.fossasia.org/ideas.html)
+
 
 ### Previous years selected proposals
 
@@ -51,6 +57,7 @@ All of us go through the same process of devouring the internet when we are writ
 #### GSoC 2016
 
 * [sonalkr132/rubygems.org](https://gist.github.com/sonalkr132/148875c61360e3349687ff05df04db2d)
+* [ananyo2012/publiclab](https://publiclab.org/notes/ananyo2012/03-25-2016/expanded-q-a-system-for-publiclab-org)
 
 ### Blogs and Manuals
 
