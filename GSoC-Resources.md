@@ -1,5 +1,37 @@
 All of us go through the same process of devouring the internet when we writing our proposal for GSoC. This is an attempt to bookmark all those resources in one place.
 
+### GSoC 2017 Ideas page
+
+
+* [Gnome](https://wiki.gnome.org/Outreach/SummerOfCode/2017/Ideas)
+
+* [libvirt - virtualization API](https://wiki.libvirt.org/page/Google_Summer_of_Code_Ideas)
+
+* [LibreOffice](https://wiki.documentfoundation.org/Development/GSoC)
+
+* [KDE](https://community.kde.org/GSoC/2017/Ideas)
+
+* [AppImage project](http://discourse.appimage.org/t/google-summer-of-code-2017/106)
+
+* [JBoss](https://developer.jboss.org/wiki/JBossCommunityGoogleSummerOfCode2017Ideas)
+
+* [CERN](https://ep-dep-sft.web.cern.ch/article/221195)
+
+* [Idris](https://github.com/idris-lang/Idris-dev/wiki/Google-Summer-of-Code-2017-ideas-&-plans)
+
+* [GNU](https://www.gnu.org/software/soc-projects/ideas-2017.html)
+
+* [BeagleBoard](http://elinux.org/BeagleBoard/GSoC/Ideas)
+
+* [Eclipse](https://wiki.eclipse.org/Google_Summer_of_Code_2017_Ideas)
+
+* [OSGeo](https://wiki.osgeo.org/wiki/Google_Summer_of_Code_2017_Ideas)
+
+* [redhenlab](http://www.redhenlab.org/summer-of-code/summer-of-code-2017---ideas-page)
+
+* [Ruby](https://github.com/rubygsoc/rubygsoc/wiki/Ideas-List)
+
+
 ### Previous years selected proposals
 
 #### GSoC 2013
@@ -25,3 +57,4 @@ All of us go through the same process of devouring the internet when we writing 
 * [Google Open Source Blog](https://opensource.googleblog.com/search/label/gsoc) - Blogs from students, mentors and organization administrators reflecting on Google Summer of Code
 * [Student and Mentor Manuals](https://developers.google.com/open-source/gsoc/resources/manual) - Great tips and FAQs for students and mentors interested in GSoC
 * [Google Summer of Code Archive](https://www.google-melange.com/archive/gsoc) - Archive of selected projects from GSoC 2009 to 2015.
+* [FLOSS Manuals - GSoCStudentGuide](http://write.flossmanuals.net/gsocstudentguide/what-is-google-summer-of-code/) - This is GOLD :blue_heart: :green_heart::purple_heart::yellow_heart:
