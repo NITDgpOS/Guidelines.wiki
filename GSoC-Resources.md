@@ -37,6 +37,7 @@ All of us go through the same process of devouring the internet when we are writ
 
 * [FOSSASIA](http://labs.fossasia.org/ideas.html)
 
+* [OpenSUSE](http://101.opensuse.org/)
 
 ### Previous years selected proposals
 
