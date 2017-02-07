@@ -39,6 +39,8 @@ All of us go through the same process of devouring the internet when we are writ
 
 * [OpenSUSE](http://101.opensuse.org/)
 
+* [SciRuby](https://github.com/SciRuby/sciruby/wiki/Google-Summer-of-Code-2017-Ideas)
+
 ### Previous years selected proposals
 
 #### GSoC 2013
