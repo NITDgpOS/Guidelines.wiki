@@ -52,7 +52,7 @@ Build a clean and simple theme for all views using Bootstrap only. Design proper
 ## Build GUI using Gtk
 GUI is a high priority requirement for manga. Check out https://github.com/NIT-dgp/manga/issues/4 for more info. 
 
-#Fearch
+# Fearch
 ## Add Download all button to ftp sites
 Issue is to inject js into an ftp page to add a "download all" button which automatically downloads all links on the
 page.
