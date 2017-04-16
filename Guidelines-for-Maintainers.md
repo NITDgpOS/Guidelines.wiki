@@ -6,7 +6,7 @@
 
 1. **Monthly releases of softwares**
    
-  We want to follow a monthly release schedule for each of the active repositories in our org. It is important to keep the project active and keep the community growing. Just think of a new feature and bug fixes for each month and make a task list in a wiki page of the repo named like **Todo - May 2017 Release**. Try to accomplish it by the end of the month and do a new release for the project with the features incorporated.
+    We want to follow a monthly release schedule for each of the active repositories in our org. It is important to keep the project active and keep the community growing. Just think of a new feature and bug fixes for each month and make a task list in a wiki page of the repo named like **Todo - May 2017 Release**. Try to accomplish it by the end of the month and do a new release for the project with the features incorporated.
 2. Conduct monthly online meetups
 3. Conduct Hackathons and workshops
 
