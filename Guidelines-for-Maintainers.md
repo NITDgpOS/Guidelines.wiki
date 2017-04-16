@@ -19,6 +19,8 @@
 ### How to be a good Maintainer
 1. Be active in chat channel
 2. Help people to understand issues
+3. Be quick to respond to Pull Requests
+4. Be ready to take up new projects and tasks
 
 ### Resources
 Here are some resources we have collected for maintainers to improve Community outreach
