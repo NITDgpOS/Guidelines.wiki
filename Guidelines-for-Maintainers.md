@@ -1,5 +1,5 @@
-1. Must follow the Code of Conduct of NIT Dgp Open Source
-2. Should be online regularly in the gitter channel
+1. Must follow the [Code of Conduct](https://github.com/NIT-dgp/Guidelines/blob/master/CODE_OF_CONDUCT.md) of NIT Dgp Open Source
+2. Should be online regularly in the [NIT-dgp/general](https://gitter.im/NIT-dgp/General) gitter channel
 3. Must be associated with at least one project team
 
 ### Tasks and events
