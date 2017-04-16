@@ -11,3 +11,7 @@
 ### How to be a good Maintainer
 1. Be active in chat channel
 2. Help people to understand issues
+
+### Resources
+1. [Growing an Open Source community - GUADEC 2016 _from coala_](https://www.youtube.com/watch?v=BdmJ6JxTzds)
+2. [The Minimally-nice Open Source Software Maintainer](http://brson.github.io/2017/04/05/minimally-nice-maintainer)
